@@ -1,0 +1,11 @@
+torch>=2.0
+numpy
+pandas
+scipy
+scikit-learn
+anndata
+scanpy
+phate
+geomloss
+umap-learn
+matplotlib

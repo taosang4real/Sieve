@@ -1,0 +1,11 @@
+*.pt
+*.pth
+*.ckpt
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+.vscode/
+data/*
+!data/prepare.py
+!data/README.md

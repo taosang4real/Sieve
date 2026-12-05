@@ -1,0 +1,12 @@
+# baselines copied from scMOD_V1/benchmark (v3 driver)
+scvi-tools>=1.1        # scVI / totalVI / MultiVI
+moscot>=0.4            # MOSCOT
+scglue>=0.3            # GLUE
+scot>=0.1              # SCOT
+networkx>=3.0          # scglue graph utils
+pot>=0.9               # scot / moscot OT backend
+anndata>=0.10
+scanpy>=1.10
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
