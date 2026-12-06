@@ -1,4 +1,4 @@
-# scmodv3
+# Sieve
 
 ```
 pip install torch anndata scanpy phate geomloss scikit-learn umap-learn matplotlib
